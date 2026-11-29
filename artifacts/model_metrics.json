@@ -1,0 +1,8 @@
+{
+  "split_date": "2026-11-11",
+  "train_rows": 330,
+  "test_rows": 85,
+  "MAE": 14.08,
+  "RMSE": 20.81,
+  "MAPE_pct": 12.37
+}
